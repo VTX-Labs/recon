@@ -12,7 +12,7 @@
 **Secret intelligence for authorized engagements — find a key, then prove what it can actually _do_.** The native TypeScript/Node implementation of `vtx-recon`.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-3182ce.svg)](LICENSE)
-[![Node 18+](https://img.shields.io/badge/node-18%2B-3182ce)](https://nodejs.org)
+[![Node 20+](https://img.shields.io/badge/node-20%2B-3182ce)](https://nodejs.org)
 [![npm](https://img.shields.io/badge/npm-%40vtx--labs%2Frecon-3182ce)](https://www.npmjs.com/package/@vtx-labs/recon)
 [![Authorized use only](https://img.shields.io/badge/use-authorized%20only-c0392b)](../TERMS.md)
 
